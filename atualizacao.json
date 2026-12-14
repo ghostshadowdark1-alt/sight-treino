@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "Pagamento do VIP no Pix: chave no card VIP com botao de copiar. R$ 1 libera 2 dias."
+  "novidades": "Gerador de codigo VIP dentro do app: pagou no Pix, gera a chave de 2 dias na hora (area do dono com senha)."
 }
