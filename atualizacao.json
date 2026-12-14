@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "4.4",
+  "versionCode": 30,
+  "versionName": "4.5",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "Perfil melhorado: botoes Logar e Criar conta separados, pronto pro salvamento no servidor."
+  "novidades": "Perfil com Logar/Criar conta e painel do dono de quem ta online (gratis ou VIP)."
 }
