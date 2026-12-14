@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "Login com conta Google ligado: entra com sua conta e a assinatura VIP fica registrada no seu nome."
+  "novidades": "Perfil no app com Gmail e senha: sua compra do VIP fica salva no seu perfil, com registro de pagamentos."
 }
