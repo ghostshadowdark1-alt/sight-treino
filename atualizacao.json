@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "IA VIP aprimorada: calcula pela tela (Hz), RAM e nivel do celular reconhecido, com teto anti-tremor, miras suavizadas e calibracao fina de +2/-2."
+  "novidades": "Assinatura permanente do app: atualizacoes futuras sem conflito de pacote. IA VIP por celular reconhecido."
 }
