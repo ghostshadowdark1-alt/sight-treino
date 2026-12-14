@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "4.1",
+  "versionCode": 28,
+  "versionName": "4.3",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "Pequenos ajustes e melhorias."
+  "novidades": "Intro nova: video de abertura com barra de carregamento (toca pra pular) e aba Comunidade com chat."
 }
