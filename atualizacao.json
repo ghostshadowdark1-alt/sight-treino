@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "5.1",
+  "versionCode": 35,
+  "versionName": "5.3",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "Servidor ligado: perfil salvo na nuvem, comunidade sincronizada pra todo mundo, quem ta online e VIP ativado automaticamente quando o pagamento confirmar."
+  "novidades": "IA VIP aprimorada com precisao estimada de ate 98% e convergencia mais forte; IA gratis um pouquinho melhor; correcao da sincronizacao do perfil com o servidor."
 }
