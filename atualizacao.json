@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "5.0",
+  "versionCode": 33,
+  "versionName": "5.1",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "Sight Treino 2.0: identidade premium, menu com 7 areas, dashboard com grafico de evolucao, treino de reflexo interativo, niveis e conquistas, VIP e Perfil em abas proprias."
+  "novidades": "Servidor ligado: perfil salvo na nuvem, comunidade sincronizada pra todo mundo, quem ta online e VIP ativado automaticamente quando o pagamento confirmar."
 }
