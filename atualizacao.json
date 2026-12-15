@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "6.4",
+  "versionCode": 42,
+  "versionName": "6.5",
   "apkUrl": "https://raw.githubusercontent.com/ghostshadowdark1-alt/sight-treino/main/sight-treino.apk.b64",
-  "novidades": "IA Gratis e IA VIP cada uma na sua aba com as mesmas 6 perguntas, e opcao de limpar o historico de sensibilidades."
+  "novidades": "Gerador VIP de volta sem perguntas na aba, abertura animada com o nome do app no lugar da intro, IA VIP mais precisa."
 }
